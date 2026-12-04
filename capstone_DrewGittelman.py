@@ -1,4 +1,5 @@
 import pandas as pd
+import matplotlib.pyplot as plt
 
 df = pd.read_csv("data/capstone_data.csv")
 #loading the data from the CSV file
@@ -50,3 +51,62 @@ print(f"Dataset shape after cleaning: {df.shape}")
 
 #Save the cleaned dataset into a new CSV file
 df.to_csv("data/cleaned_capstone_data.csv", index=False)
+
+#Business questions
+
+#1. How long do the small businesses have to pay back their loans on average?
+average_term = df["term_months"].mean() #finds the average term in months
+shortest_term = df["term_months"].min() #finds the shortest term in months
+longest_term = df["term_months"].max() #finds the longest term in months
+print(f"Average loan term: {average_term:.2f} months")
+print(f"Shortest loan term: {shortest_term} months")
+print(f"Longest loan term: {longest_term} months")
+
+#2. What interest rates are being offered to the small businesses?
+average_rate = df["interest_rate"].mean() #finds the average interest rate
+lowest_rate = df["interest_rate"].min() #finds the lowest interest rate
+highest_rate = df["interest_rate"].max() #finds the highest interest rate
+print(f"Average interest rate: {average_rate:.2f}%")
+print(f"Lowest interest rate: {lowest_rate:.2f}%")
+print(f"Highest interest rate: {highest_rate:.2f}%")
+
+#3. What standards or requirements do the small businesses have to meet in order to qualify for a loan?
+print("Small businesses must meet the following requirements to qualify for a loan:")
+print(df["industry"].value_counts()) #counts loans by industry
+print(df["credit_score"].describe()) #checks borrowers cred score statistics
+print(df["employees"].describe()) #checks borrowers # of employees statisitcs
+
+#Charts 
+
+#Chart #1 Loan repayments
+
+df["term_months"].value_counts().sort_index().plot(kind='bar', color='green')
+plt.title("Loan Repayment Terms")
+plt.xlabel("Term (Months)")
+plt.ylabel("Number of Loans")
+plt.tight_layout()
+
+plt.savefig("graphs/loan_repayment_terms.png")
+plt.close()
+
+#Chart #2 Interest rates
+
+df["interest_rate"].plot(kind='hist',bins=10, color='green', edgecolor ='yellow')
+plt.title("Interest Rate Distribution")
+plt.xlabel("Interest Rate (%)")
+plt.ylabel("Number of Loans")
+plt.tight_layout()
+
+plt.savefig("graphs/interest_rate_distribution.png")
+plt.close()
+
+#Chart #3 Loan Status
+
+df["industry"].value_counts().plot(kind='bar', color='green')
+plt.title("Loan Status by Industry")
+plt.xlabel("industry")
+plt.ylabel("Number of Loans")
+plt.tight_layout()
+
+plt.savefig("graphs/loan_status_by_industry.png")
+plt.close()
