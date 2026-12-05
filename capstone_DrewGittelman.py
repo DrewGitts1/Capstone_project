@@ -1,7 +1,8 @@
+
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("data/capstone_data.csv")
+df = pd.read_csv("data/capstone_finance.csv")
 #loading the data from the CSV file
 
 print(df.head())  #displays first 5 rows
