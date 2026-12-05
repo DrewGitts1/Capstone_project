@@ -1,1 +1,41 @@
+Small business report
 
+
+1. How long do the small businesses have to pay back their loans on average?
+I found that the average repayment time for the loans was 45.91 months.
+The shortest repayment term was 12 months.
+The longest repayment term was 84 months.
+
+A 12 month loan has to be repaid in a shorter amount of time then the 84 month loan
+so the borrowers payments each month will be usually higher. The 84 monh loan is so 
+long and spread out over a large period of time that the monthly payments are shorter.
+
+
+2. What interest rates are being offered to the small businesses?
+I found that the average interest rate was 10.08%.
+The lowest interest rate was 6%.
+The highest interest rate was 17.5%.
+
+Interes rates differ from business to business due to the businesses credit score, the
+amount being borrowed, and the businesses financial background.
+
+
+
+3. What standards or requirements do the small businesses have to meet in order to qualify for a loan?
+I found that the most common industry that was getting loans was retail who recieving 800 loans.
+The average credit score was 689.12.
+The average number of employees working for the small businesses is 25.47.
+
+Retail is the most common industry that is receiving loans but not the only industry that is,
+the average credit score of the businesses is 689 which hints that the small businesses have a
+relatively decent credit score so they pay their stuff back on time, and lastly the businesses
+average roughly 25 employees meaning that the small businesses have an established workforce and
+are not super small in there production or operations.
+
+Conclusion
+
+Overall the financial document shows businesses from several industries but most commonly found 
+from the retail industry. The lenders should consider credit scores, amount the loans are, and 
+how the loans will be repaid when checking on who they will be giving the loans to. All in all,
+the lender should be approving qualified businesses who will pay off their loans on time to 
+reduce the risk of losing money.
